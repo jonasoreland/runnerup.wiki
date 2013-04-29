@@ -1,1 +1,1 @@
-Welcome to the runnerup wiki!
+Welcome to the RunnerUp wiki!
