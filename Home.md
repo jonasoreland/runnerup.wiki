@@ -8,6 +8,9 @@ Anyone can edit!
 ***
 
 # What is this:
+
 *Target pace moving average seconds
+
 *Target pace grace seconds
+
 *Smooth pace filter: mm(31);kz(5,13);sg(5)
