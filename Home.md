@@ -4,3 +4,8 @@ Please add any documentation that you find relevant on RunnerUp here.
 Anyone can edit!
 
 /Jonas
+
+What is this:
+Target pace moving average seconds
+Target pace grace seconds
+Smooth pace filter: mm(31);kz(5,13);sg(5)
