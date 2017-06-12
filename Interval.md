@@ -1,0 +1,1 @@
+The **Interval** tab allows you to manage a workout with repetitions of action and rest. 
