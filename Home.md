@@ -17,3 +17,6 @@ Anyone can edit!
 
 # Bugs
 See the [Issue List](/jonasoreland/runnerup/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen) for details.
+
+# Beta
+Join the [G+ beta release group](https://plus.google.com/communities/112040124647770742805?cfem=1) for the latest release candidates.
