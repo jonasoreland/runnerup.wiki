@@ -1,1 +1,1 @@
-The **Feed** tab connects you to any online [accounts](accounts) you have configured.
+The **Feed** tab connects you to any online [accounts](accountsettings) you have configured.
