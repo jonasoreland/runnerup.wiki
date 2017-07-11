@@ -6,3 +6,5 @@ The **Interval** tab allows you to manage a workout with repetitions of action a
 * Rest type: Select either a time-based or distance-based action interval.
 
 Additionally, there are check boxes for warm up and cool down.
+
+Please note that during the rest periods, the distance/time you run in these rest periods is measured, but not stored.  So this will not show up in the graph when you finish running. If you want to record your travelled distance/time during these periods, it's better to use the Advanced tab, and add workout,using "recovery" instead of "rest".
