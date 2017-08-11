@@ -11,10 +11,10 @@ The project [README](/jonasoreland/runnerup/blob/master/README.md) contains some
 
 ## User information
 A description of the screens and features in the app. 
-[Overview](Overview.md)
+[Overview](Overview)
 
 The statatus and features of the synchronizers that RunnerUp can upload/download from.
-[Synchronization-with-external-providers](Synchronization-with-external-providers.md)
+[Synchronization-with-external-providers](Synchronization-with-external-providers)
 
 ## Translations
 
@@ -23,17 +23,17 @@ The statatus and features of the synchronizers that RunnerUp can upload/download
 Interested in helping to translate RunnerUp? Contribute [on Transifex](https://www.transifex.com/projects/p/runner-up-android).
 
 ## Developer information
-[CONTRIBUTING](CONTRIBUTING.md)
+[CONTRIBUTING](CONTRIBUTING)
 
-[How-to-build-this-project](How-to-build-this-project.md)
+[How-to-build-this-project](How-to-build-this-project)
 
 An older description of features and status. 
-[TODO-list](TODO-list.md)
+[TODO-list](TODO-list)
 
 [Issue List](/jonasoreland/runnerup/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen) for details.
 
 Links to descriptions about webservices (some hints in the code too).
-[Webservices-and-API-list](Webservices-and-API-list.md)
+[Webservices-and-API-list](Webservices-and-API-list)
 
 ### Dependencies
 * [Ant Plugin](http://www.thisisant.com): Used to retrieve heart rate monitor data.
