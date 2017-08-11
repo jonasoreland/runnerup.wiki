@@ -1,5 +1,3 @@
-# Todo list
-
 This list may be outdated, please see the [issue list](https://github.com/jonasoreland/runnerup/issues) and [GitHub projects](https://github.com/jonasoreland/runnerup/projects).
 
 * [X] make GUI translatable
