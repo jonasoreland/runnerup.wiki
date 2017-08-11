@@ -17,4 +17,4 @@
 
 You can also synchronize several providers with [tapiriik](https://github.com/cpfair/tapiriik).
 
-If you are looking for developer details, take a look at [web-services.txt](Documentation/web-services.txt).
+If you are looking for developer details, take a look at [the wiki](https://github.com/jonasoreland/runnerup/wiki/Webservices-and-API's-list).
