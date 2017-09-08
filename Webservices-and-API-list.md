@@ -28,3 +28,15 @@ http://sergeykrasnov.ru/subsites/dev/garmin-connect-statisics/
 
 Misc/Multi:
 https://github.com/cpfair/tapiriik/tree/master/tapiriik/services
+
+--
+Other:
+VeloHero, https://github.com/jonasoreland/runnerup/issues/629:
+https://app.velohero.com/dashboard
+https://sites.google.com/site/veloherohelp/frequently-asked-questions/is-there-an-api-for-developers
+
+Smashrun, https://github.com/jonasoreland/runnerup/issues/592
+https://api.smashrun.com/v1/documentation
+
+OpenGTS, https://github.com/jonasoreland/runnerup/issues/561
+http://opengts.org
