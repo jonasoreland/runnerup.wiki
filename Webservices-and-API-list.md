@@ -40,3 +40,5 @@ https://api.smashrun.com/v1/documentation
 
 OpenGTS, https://github.com/jonasoreland/runnerup/issues/561
 http://opengts.org
+
+OSM, http://wiki.openstreetmap.org/wiki/API_v0.6#GPS_Traces
