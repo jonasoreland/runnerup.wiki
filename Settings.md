@@ -13,6 +13,9 @@ The grace time until pace over/below the target coach pace reports that the pace
 Smoothing algorithm for the pace graph
 
 From the GraphView source the smoothing algorithms are:
+
 mm: moving median
+
 Kz Kolmogorov Zurbenko moving average low pass algorithm https://en.m.wikipedia.org/wiki/Kolmogorov%E2%80%93Zurbenko_filter
+
 SG   Savitzky Golay algorithm https://en.m.wikipedia.org/wiki/Savitzky%E2%80%93Golay_filter
