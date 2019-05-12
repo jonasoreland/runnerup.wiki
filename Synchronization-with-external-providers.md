@@ -18,6 +18,8 @@
 
 You can also synchronize several providers with [tapiriik](https://github.com/cpfair/tapiriik).
 
+Workouts can be exported by sharing and imported in a similar way (in 2.0).
+
 If you are looking for developer details, take a look at [the wiki](https://github.com/jonasoreland/runnerup/wiki/Webservices-and-API-list).
 
 1. 2.0 versions
