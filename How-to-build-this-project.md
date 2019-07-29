@@ -5,7 +5,7 @@ Do not forget to run "git lfs install" after installation.
 2. Run the following command to get all submodules:
 
    git submodule init && git submodule update
-        
+
 # Android Studio
 To build with Android Studio:
 
@@ -22,6 +22,17 @@ To build with Android Studio:
     
 5. Press on the play button and the project should compile and deploy to your 
        device!
+
+# mapbox
+
+The route or path of an activity or workout is displayed via the [Mapbox Map SDK](https://docs.mapbox.com/help/tutorials/first-steps-android-sdk/#create-an-android-studio-project).
+You will need a [mapbox account](https://www.mapbox.com/signup/) and an [access token](https://docs.mapbox.com/help/how-mapbox-works/access-tokens/) to build the app with a map view included.
+Choose as scope of the token `styles:read` and `fonts:read` (should be enough).
+Create the file `mapbox.properties` in the root of your project and put there your token you've created for runnerup:
+```
+mapboxAccessToken="<token>"
+```
+See also the build configuration file `app/build.gradle` where the `mapbox.properties` file is read.
 
 # Netbeans
 NetBeans IDE is not officially supported, this guide is not maintained. See the Android Studio for more details.
