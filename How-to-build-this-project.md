@@ -1,8 +1,8 @@
 # Get the source
-1. Git with LFS is required, for instance included with Git for Windows since 2.12
-Do not forget to run "git lfs install" after installation.
 
-2. Run the following command to get all submodules:
+Submodules are used (previously also LFS), clone and update submodules.
+
+Run the following command to get all submodules:
 
    git submodule init && git submodule update
 
@@ -23,7 +23,16 @@ To build with Android Studio:
 5. Press on the play button and the project should compile and deploy to your 
        device!
 
-# mapbox
+# Free version
+RunnerUp uses a few external libraries like Google Play Services and ANT+. The F-Droid version is not allowed to include those libraries, so the app deletes the libs when building. See the F-Droid build script too:
+https://gitlab.com/fdroid/fdroiddata/tree/master/metadata
+
+# Required keys
+Even if the source is open (except the external libraries), the client secrets to access services are not open but private to the builder. This especially applies to the Play release key, only available for the maintainer.
+Some other keys can be added manually.
+
+## Mapbox
+RunnerUp uses a free account, that may run out of quota.
 
 The route or path of an activity or workout is displayed via the [Mapbox Map SDK](https://docs.mapbox.com/help/tutorials/first-steps-android-sdk/#create-an-android-studio-project).
 You will need a [mapbox account](https://www.mapbox.com/signup/) and an [access token](https://docs.mapbox.com/help/how-mapbox-works/access-tokens/) to build the app with a map view included.
@@ -34,21 +43,16 @@ mapboxAccessToken="<token>"
 ```
 See also the build configuration file `app/build.gradle` where the `mapbox.properties` file is read.
 
-# Netbeans
-NetBeans IDE is not officially supported, this guide is not maintained. See the Android Studio for more details.
+## RunAlyze
+By default, upload to RunAlyze is possible to the testing server.
+To update to the live server, contact the RunAlyze team to get a client secret/id. This is likely only granted if you are doing a permanent fork of the application.
+Add the following to runalyze.properties
+```# suppress inspection "UnusedProperty" for whole file
+CLIENT_ID="<your id>"
+CLIENT_SECRET="<your secret>"
+```
 
-1. Make sure the Android (NBAndroid) and Android Gradle Support plugins are 
-       installed in the IDE
+## DropBox
+Register an app at https://www.dropbox.com/developers/apps/
 
-2. Open NetBeans IDE and then open the project RunnerUp
-
-3. Expand Subprojects and open "app"
-
-4. On project "app" right-click and choose Build
-       The built .apk are under app/build/outputs/apk/
-
-5. Additional tasks such as install to device are under right-click and choose 
-       Tasks
-
-# Eclipse
-Currently developing with Eclipse is broken, due to changes made for android wear. Patches that restore eclipse but keeps android wear structure is welcome.
+Add the id/secret to dropbox.properties similar as for RunAlyze.
