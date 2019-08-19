@@ -3,19 +3,33 @@ This list may be outdated, please see the [issue list](https://github.com/jonaso
 List cleaned up from old entries, the remaining are not highest priority.
 
 ## Refactoring
- * #648 Convert to AppCompatActivity 
- * #812 Update to Wear 2.0, to allow latest Play services. Must be done by someone with a Wear 2.0 device and the interest. 
- * AndroidX migration, requires #648, #812 and is required to keep registered in Play.
-
-## UI
+ * #648 Convert to AppCompatActivity, fragments
+ * #812 Update to Wear 2.0, to allow latest Play services. Must be done by someone with a Wear 2.0 device and interest for the Wear app.
+ * AndroidX migration, requires #648, #812 and is likely required to keep registered in Play next year.
+ * Intent to start activity, also when GPS is off
+ * Drive the internal tick with extra timer. This will allow for non-GPS workouts as well as better precision for time targets
 
 ## Workouts
+ * Store Sport and audio cue within the workout. This is the start for profiles.
+ *
+ * Change Basic and Interval to auto added workouts. With Sport stored with the workout add Running, Cycling, Other and Interval as default workouts (can be edited, but if removed they will be added again).
+ * Merge lap and Step/Interval concepts. Laps are really just a subset of steps used in basic workouts for manual and autolaps. This difference is hard to explain and to implement. Some changes:
+  - Basic workouts and last cooldown step need to be ended with infinitive number of repetitions
+  - Autolaps are replaced by configurable distance steps. No distance will be no autolap, but 
+  - Lap in the last step will not end the workout, only end button (also if target is Button).
+  - Periodic cues depends on the start of steps. To be able to get the same feedback audio cues need to be separated for periodic and end of step.
+
+## UI
+ * Remove basic/Interval tabs as all are Advanced workouts (current Sport menu will be workout dropdown with a workout similar to Basic-Running as default)
+ * Extended notification, at least with current lap and workout step (current and next, repetitions)
+ * Start activity from notification
+ * Some way to see laps and map during a run. Map should not be visible by default though, to limit map downloads.
 
 ## Misc
 * [ ] speed and/or pace
 * [ ] smoothing of raw data (offline only??)
 * [ ] edit laps (e.g crop/merge/delete)
-* [X] edit advanced workouts
+* [X] edit advanced workouts steps (but not adding/removing steps)
 * [ ] advanced audio cue editor
 * [ ] add more downloaders (see web-services.txt for docs)
 * [ ] fix so that external ID is populated on upload (and checked on download) (partially done)
