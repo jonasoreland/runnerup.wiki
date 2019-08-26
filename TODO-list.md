@@ -11,13 +11,12 @@ List cleaned up from old entries, the remaining are not highest priority.
 
 ## Workouts
  * Store Sport and audio cue within the workout. This is the start for profiles.
- *
  * Change Basic and Interval to auto added workouts. With Sport stored with the workout add Running, Cycling, Other and Interval as default workouts (can be edited, but if removed they will be added again).
  * Merge lap and Step/Interval concepts. Laps are really just a subset of steps used in basic workouts for manual and autolaps. This difference is hard to explain and to implement. Some changes:
   - Basic workouts and last cooldown step need to be ended with infinitive number of repetitions
-  - Autolaps are replaced by configurable distance steps. No distance will be no autolap, but 
-  - Lap in the last step will not end the workout, only end button (also if target is Button).
-  - Periodic cues depends on the start of steps. To be able to get the same feedback audio cues need to be separated for periodic and end of step.
+  - Autolaps are replaced by configurable distance steps. No distance will be no autolap
+  - Lap button in the last step will not end the workout, only end button (also if target is Button).
+  - Periodic cues depends on the start of steps. To be able to get the same feedback audio cues need to be separated for periodic and end of step, but the trigger time/distance will be related to the step not activity.
 
 ## UI
  * Remove basic/Interval tabs as all are Advanced workouts (current Sport menu will be workout dropdown with a workout similar to Basic-Running as default)
@@ -35,3 +34,6 @@ List cleaned up from old entries, the remaining are not highest priority.
 * [ ] fix so that external ID is populated on upload (and checked on download) (partially done)
 * [ ] unify code for unique-ing activities between feed and download
 * [ ] preview/edit mode for wear
+* #842 Power support
+* #791 Strava login with Google
+* !184 Start/stop run with voice commands (requires intent to start)
