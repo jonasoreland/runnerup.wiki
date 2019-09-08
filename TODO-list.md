@@ -22,7 +22,7 @@ List cleaned up from old entries, the remaining are not highest priority.
 ## UI
  * Remove Basic/Interval tabs as all are Advanced workouts (current Sport menu will be workout dropdown with a workout similar to Basic-Running as default)
  * Extended notification, at least with current lap and workout step (current and next, repetitions)
- * Start activity from notification
+ * Start activity from notification (requires intent)
  * Some way to see laps and map during a run. Map should not be visible by default though, to limit map downloads.
 
 ## Misc
