@@ -10,8 +10,8 @@
 | jogg.se      | No     |          |        | Running                                   |
 | MapMyRun     | No     |          |        | Running/Biking                            |
 | Nike+        | No     |          | No     | Running                                   |
-| Runalyze     | No<sup>1</sup> |  |        | Running/Walking/Biking/Other              |
-| RunKeeper    | OK<sup>2</sup> | OK |      | Running/Walking/Biking/Other              |
+| Runalyze     | OK<sup>1</sup> |  |        | Running/Walking/Biking/Other              |
+| RunKeeper    | OK<sup>2</sup> | OK<sup>2</sup> |      | Running/Walking/Biking/Other              |
 | RunningAHEAD | No     |          |        | Running/Biking/Other                      |
 | Runtastic    | No     |          |        | Running/Biking/Other                      |
 | Strava       | OK     |          |        | Running/Biking/Other                      |
