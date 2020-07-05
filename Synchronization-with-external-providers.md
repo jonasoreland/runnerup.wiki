@@ -1,7 +1,7 @@
 | NAME         | UPLOAD | DOWNLOAD | FEED   | SPORTS                                    |
 | -------------|--------|----------|--------|-------------------------------------------|
 | Digifit      | No     |          |        | Running/Biking/Other                      |
-| Dropbox      | OK<sup>1</sup> |  |        | Running/Walking/Biking                    |
+| Dropbox      | OK<sup>3</sup> |  |        | Running/Walking/Biking                    |
 | Endomondo    | OK     |          | OK     | Running/Walking/Biking/Orienteering/Other |
 | Facebook     | No     |          |        | Running/Walking/Biking/Orienteering       |
 | FunBeat      | No     |          | No     | Running                                   |
@@ -15,6 +15,7 @@
 | RunningAHEAD | No     |          |        | Running/Biking/Other                      |
 | Runtastic    | No     |          |        | Running/Biking/Other                      |
 | Strava       | OK     |          |        | Running/Biking/Other                      |
+| WebDAV       | OK<sup>1</sup> |  |        | Running/Walking/Biking                    |
 
 You can also synchronize several providers with [tapiriik](https://github.com/cpfair/tapiriik).
 
@@ -23,4 +24,5 @@ Workouts can be exported by sharing and imported in a similar way (in 2.0).
 If you are looking for developer details, take a look at [the wiki](https://github.com/jonasoreland/runnerup/wiki/Webservices-and-API-list).
 
 1. 2.0 versions
-2. RunKeeper has depreciated their HealthGraph API, sync will likely stop working in some time.
+2. RunKeeper has depreciated their HealthGraph API, sync will likely stop working in some time
+3. In 2.0, but currently closed for new subscribers
