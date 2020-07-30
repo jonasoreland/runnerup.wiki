@@ -56,3 +56,22 @@ CLIENT_SECRET="<your secret>"
 Register an app at https://www.dropbox.com/developers/apps/
 
 Add the id/secret to dropbox.properties similar as for RunAlyze.
+
+# Publish
+Before publishing, check the ProGuard configuration for errors:
+```
+./gradlew app:minifyLatestReleaseWithProguard
+```
+A cleanup for MapBox may be needed.
+
+To create the GitHub release:
+```
+./gradlew app:assembleLatestRelease
+```
+
+To create the app bundle for Google Play:
+```
+./gradlew app:bundleLatestRelease
+```
+
+F-Droid releases are built when creating a tag for a release.
