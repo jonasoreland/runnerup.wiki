@@ -58,16 +58,24 @@ Register an app at https://www.dropbox.com/developers/apps/
 Add the id/secret to dropbox.properties similar as for RunAlyze.
 
 # Publish
-Before publishing, check the ProGuard configuration for errors:
+
+## Checks
+
+Travis builds run builds with Lint and a few tests, should be OK.
+
+Check the ProGuard configuration for errors. R8 is enabled by default but there are not
 ```
 ./gradlew app:minifyLatestReleaseWithProguard
 ```
 A cleanup for MapBox may be needed.
 
+## Release builds
+
 To create the GitHub release:
 ```
 ./gradlew app:assembleLatestRelease
 ```
+[Create release](https://github.com/jonasoreland/runnerup/releases/new)
 
 To create the app bundle for Google Play:
 ```
@@ -75,3 +83,6 @@ To create the app bundle for Google Play:
 ```
 
 F-Droid releases are built when creating a tag for a release.
+Buildserver output almost realtime: https://f-droid.org/wiki/index.php?title=Special:RecentChanges&days=30&from=&hidebots=0&hideanons=1&hideliu=1&limit=500
+
+[Latest build](https://f-droid.org/wiki/page/org.runnerup.free/lastbuild)
