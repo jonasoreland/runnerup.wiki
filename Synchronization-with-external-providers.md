@@ -2,7 +2,7 @@
 | -------------|--------|----------|--------|-------------------------------------------|
 | Digifit      | No     |          |        | Running/Biking/Other                      |
 | Dropbox      | OK<sup>3</sup> |  |        | Running/Walking/Biking                    |
-| Endomondo    | OK     |          | OK     | Running/Walking/Biking/Orienteering/Other |
+| Endomondo    | OK<sup>4</sup> |  | OK     | Running/Walking/Biking/Orienteering/Other |
 | Facebook     | No     |          |        | Running/Walking/Biking/Orienteering       |
 | FunBeat      | No     |          | No     | Running                                   |
 | Garmin       | No     |          |        | Running/Walking/Biking/Other              |
@@ -26,3 +26,4 @@ If you are looking for developer details, take a look at [the wiki](https://gith
 1. 2.0 versions
 2. RunKeeper has depreciated their HealthGraph API, sync will likely stop working in some time
 3. In 2.0, but currently closed for new subscribers
+4. Under Armour will "discontinue its Endomondo platform’s operations at the end of 2020.”
