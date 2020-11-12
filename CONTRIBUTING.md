@@ -31,7 +31,7 @@ To build the app using [Android Studio](/jonasoreland/runnerup/wiki/How-to-build
 ## Where to start
 
 - Look at issues
-- Look at the [TODO](TODO) list
+- Look at the [TODO](TODO-list) list
 - Write some tests
 - Help translating at https://www.transifex.com/organization/runner-up/dashboard
 
