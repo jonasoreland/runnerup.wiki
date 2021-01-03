@@ -1,11 +1,11 @@
 | NAME         | UPLOAD | DOWNLOAD | FEED   | SPORTS                                    |
 | -------------|--------|----------|--------|-------------------------------------------|
 | Dropbox      | OK<sup>2</sup> |  |        | Running/Walking/Biking                    |
-| Runalyze     | OK |  |        | Running/Walking/Biking/Other              |
-| RunKeeper    | OK<sup>1</sup> | OK<sup>2</sup> |      | Running/Walking/Biking/Other              |
+| Runalyze     | OK     |          |        | Running/Walking/Biking/Other              |
+| RunKeeper    | OK<sup>1</sup> | OK |      | Running/Walking/Biking/Other              |
 | RunningAHEAD | No     |          |        | Running/Biking/Other                      |
 | Strava       | OK     |          |        | Running/Biking/Other                      |
-| WebDAV       | OK |  |        | Running/Walking/Biking                    |
+| WebDAV       | OK     |          |        | Running/Walking/Biking                    |
 
 You can also synchronize several providers with [tapiriik](https://github.com/cpfair/tapiriik).
 
