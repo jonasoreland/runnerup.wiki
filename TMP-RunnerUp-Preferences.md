@@ -84,13 +84,13 @@
 ## Audio cues
 Select Profile to work on or create a new one in the upper right corner
 
-* Triggers
+##### Settings > Audio cues > Triggers
    * Time trigger
       - Cue interval (s)
    * Distance trigger
       _ Cue interval (m)
    * End of lap
-* Cue information
+##### Settings > Audio cues > Cue information
    * Include units in cues
    * Total cues
       - distance
@@ -115,13 +115,13 @@ Select Profile to work on or create a new one in the upper right corner
       - speed
       - _heart rate_
       - _cadence_
-* Other cues
+##### Settings > Audio cues > Other cues
    * Target coaching
    * Skip event audio cues
    * Lap start
    * HRM connection cues
    * Mute music during audio cues
-* Test audio cues
+##### Settings > Audio cues > Test audio cues
    * Press here 
    * Audio cue language
    * Android text-to-speech settings
