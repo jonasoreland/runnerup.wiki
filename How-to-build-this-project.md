@@ -13,8 +13,10 @@ To build with Android Studio:
     
    http://developer.android.com/sdk/installing/studio.html
         
-2. When Android Studio is started, choose import project and pick the build.gradle 
-       file inside the runnerup folder.
+2. When Android Studio is started
+   * choose import project and pick the build.gradle file inside the runnerup folder
+      or
+   * fork the github repo and import from github into Android studio
     
 3. If Android Studio asks about what gradle to use, choose "gradle wrapper".
     
@@ -26,6 +28,13 @@ To build with Android Studio:
 # Free version
 RunnerUp uses a few external libraries like Google Play Services and ANT+. The F-Droid version is not allowed to include those libraries, so the app deletes the libs when building. See the F-Droid build script too:
 https://gitlab.com/fdroid/fdroiddata/tree/master/metadata
+
+### org.runnerup.free
+It's needed to add
+`org.runnerup.free=true`
+to `gradle.properties` file
+
+The Download of Mapbox will fail without proper key. Setting this property in `gradle.properties` builds without Mapbox
 
 # Required keys
 Even if the source is open (except the external libraries), the client secrets to access services are not open but private to the builder. This especially applies to the Play release key, only available for the maintainer.
