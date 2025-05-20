@@ -1,5 +1,5 @@
-RunnerUp opens with a four-tab screen. The four tabs are: 
+RunnerUp opens with a three-tab screen:
+
 * [Start](Start)
-* [Feed](Feed)
 * [History](History)
 * [Settings](Settings)

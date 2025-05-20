@@ -1,6 +1,7 @@
 # Contributing guidelines
 
-Contributions are very welcome. RunnerUp is open source software licensed under the [GPL](LICENCE).
+Contributions are very welcome.
+RunnerUp is open source software licensed under the [GPL](LICENCE).
 
 ## Development
 
@@ -22,7 +23,7 @@ To build the app using [Android Studio](/jonasoreland/runnerup/wiki/How-to-build
 
 ## Making changes
 
-1. Fork it ( https://github.com/jonasoreland/runnerup/fork )
+1. Fork it ( <https://github.com/jonasoreland/runnerup/fork> )
 2. Create your feature branch (`git checkout -b my-new-feature`)
 3. Commit your changes (`git commit -am 'Add some feature'`)
 4. Push to the branch (`git push origin my-new-feature`)
@@ -33,7 +34,7 @@ To build the app using [Android Studio](/jonasoreland/runnerup/wiki/How-to-build
 - Look at issues
 - Look at the [TODO](TODO-list) list
 - Write some tests
-- Help translating at https://www.transifex.com/organization/runner-up/dashboard
+- Help translating at <https://www.transifex.com/organization/runner-up/dashboard>
 
 ## How to succeed in getting your Pull Request (PR) merged
 

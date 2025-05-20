@@ -1,14 +1,14 @@
-RunnerUp includes a full set of options for controlling audio cues. The audio cues are managed from the Settings Tab, under Audio Cues. 
+RunnerUp includes a full set of options for controlling audio cues. The audio cues are managed from the Settings Tab, under Audio Cues.
 
 Settings include:
 
 **Time triggered audio cue**: Provides a cue for every given period of time. Elapsed time audio cues are designated in seconds.
 
-**Distance triggered audio cue**: Provides a cue for every given distance travelled. Distance audio cues are designated in metres. 
+**Distance triggered audio cue**: Provides a cue for every given distance travelled. Distance audio cues are designated in metres.
 
 **End of lap audio cue**: Provides a cue for every given lap.
 
-**Mute music during audio cues**
+**Mute music during audio cues**:
 
 For each cue you set, you can specify the type of information to hear. The list of individually-selected cues includes:
 
