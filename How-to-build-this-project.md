@@ -4,7 +4,9 @@ Submodules are used (previously also LFS), clone and update submodules.
 
 Run the following command to get all submodules:
 
-   git submodule init && git submodule update
+```bash
+git submodule init && git submodule update
+```
 
 ## Android Studio
 
@@ -24,27 +26,22 @@ To build with Android Studio:
 4. Let Android Studio sync the project
 
 5. Press on the play button and the project should compile and deploy to your
-       device!
+device!
 
 ## Free version
 
-RunnerUp uses a few external libraries like Google Play Services and ANT+. The F-Droid version is not allowed to include those libraries, so the app deletes the libs when building. See the F-Droid build script too:
+RunnerUp uses a few external libraries like Google Play Services and ANT+.
+The F-Droid version is not allowed to include those libraries, so the app deletes the libs when building.
+See the F-Droid build script too:
 <https://gitlab.com/fdroid/fdroiddata/tree/master/metadata>
-
-### org.runnerup.free
-
-It's needed to add
-`org.runnerup.free=true`
-to `gradle.properties` file
-
-The Download of Mapbox will fail without proper key. Setting this property in `gradle.properties` builds without Mapbox
 
 ## Required keys
 
-Even if the source is open (except the external libraries), the client secrets to access services are not open but private to the builder. This especially applies to the Play release key, only available for the maintainer.
+Even if the source is open (except the external libraries), the client secrets to access services are not open but private to the builder.
+This especially applies to the Play release key, only available for the maintainer.
 Some other keys can be added manually.
 
-### Mapbox
+#### Mapbox
 
 RunnerUp uses a free account, that may run out of quota.
 
@@ -59,10 +56,11 @@ mapboxAccessToken="<token>"
 
 See also the build configuration file `app/build.gradle` where the `mapbox.properties` file is read.
 
-### RunAlyze
+#### RunAlyze
 
 By default, upload to RunAlyze is possible to the testing server.
-To update to the live server, contact the RunAlyze team to get a client secret/id. This is likely only granted if you are doing a permanent fork of the application.
+To update to the live server, contact the RunAlyze team to get a client secret/id.
+This is likely only granted if you are doing a permanent fork of the application.
 Add the following to runalyze.properties
 
 ```bash
@@ -71,44 +69,41 @@ CLIENT_ID="<your id>"
 CLIENT_SECRET="<your secret>"
 ```
 
-### DropBox
+#### DropBox
 
 Register an app at <https://www.dropbox.com/developers/apps/>
 
 Add the id/secret to dropbox.properties similar as for RunAlyze.
 
-## Publish
-
 ## Checks
 
-Travis builds run builds with Lint and a few tests, should be OK.
+Run lint for both the app and wear
 
-Check the ProGuard configuration for errors.
-R8 is enabled by default but there are not
+## Publish
 
-```bash
-./gradlew app:minifyLatestReleaseWithProguard
-```
-
-A cleanup for MapBox may be needed.
+Update the changelog and add a release text file for F-Droid.
 
 ### Release builds
 
-To create the GitHub release:
+#### GitHub release
 
 ```bash
 ./gradlew app:assembleLatestRelease
+./gradlew wear:assembleRelease
 ```
 
 [Create release](https://github.com/jonasoreland/runnerup/releases/new)
+Copy the message for an existing release to get the download counter.
 
-To create the app bundle for Google Play:
+#### Google Play
 
 ```bash
 ./gradlew app:bundleLatestRelease
 ```
 
-F-Droid releases are built when creating a tag for a release.
-Buildserver output almost realtime: <https://f-droid.org/wiki/index.php?title=Special:RecentChanges&days=30&from=&hidebots=0&hideanons=1&hideliu=1&limit=500>
+#### F-Droid
 
-[Latest build](https://f-droid.org/wiki/page/org.runnerup.free/lastbuild)
+[F-Droid](https://f-droid.org/wiki/page/org.runnerup.free) releases are built when creating a tag for a release with a `_free` suffix.
+
+Buildserver output almost realtime:
+<https://f-droid.org/wiki/index.php?title=Special:RecentChanges&days=30&from=&hidebots=0&hideanons=1&hideliu=1&limit=500>
