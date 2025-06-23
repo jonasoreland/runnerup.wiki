@@ -28,6 +28,34 @@ To build with Android Studio:
 5. Press on the play button and the project should compile and deploy to your
 device!
 
+## From command line
+
+To build from command line
+
+1. Install Android Sdk e.g. in /home/your-name/Android/Sdk
+
+   e.g using Android studio ?
+
+2. Install git lfs
+
+3. Checkout grade wrapper using lfs
+
+```bash
+git lfs checkout
+```
+
+4. Set ANDROID_HOME=/home/your-name/Android/Sdk
+
+```bash
+export ANDROID_HOME=/home/your-name/Android/Sdk
+```
+
+5. Build
+
+```bash
+./gradlew assembleDebug
+```
+
 ## Free version
 
 RunnerUp uses a few external libraries like Google Play Services and ANT+.
