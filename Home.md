@@ -19,10 +19,12 @@ The statatus and features of the synchronizers that RunnerUp can upload/download
 
 ## Translations
 
-<img border="0" src="https://img.shields.io/badge/tranlations-Transifex-blue"/><br/><a target="_blank" href="https://www.transifex.com/projects/p/runner-up-android/resource/stringsxml/">
+<img border="0" src="https://img.shields.io/badge/tranlations-Transifex-blue"/><br/><a target="_blank" href="https://app.transifex.com/runner-up/runner-up-android/content/">
 <!--img border="0" src="https://ds0k0en9abmn1.cloudfront.net/static/charts/images/tx-logo-micro.646b0065fce6.png"/></a-->
 
-Interested in helping to translate RunnerUp? Contribute [on Transifex](https://www.transifex.com/projects/p/runner-up-android).
+Interested in helping to translate RunnerUp? Contribute [on Transifex](https://app.transifex.com/runner-up/runner-up-android/content/).
+
+The maintainer pushes updated source resources to Transifex at changes, updated translations are then pulled to GitHub.
 
 ## Developer information
 
