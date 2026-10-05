@@ -14,7 +14,7 @@ The project [README](/jonasoreland/runnerup/blob/master/README.md) contains some
 A description of the screens and features in the app.
 [Overview](Overview)
 
-The statatus and features of the synchronizers that RunnerUp can upload/download from.
+The status and features of the synchronizers that RunnerUp can upload/download from.
 [Synchronization-with-external-providers](Synchronization-with-external-providers)
 
 ## Translations
